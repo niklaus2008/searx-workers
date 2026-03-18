@@ -1,0 +1,14 @@
+name = "searx-workers"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+account_id = "0982d9e748569c1b4f454a305971656f"
+
+[vars]
+SEARXNG_URL = ""
+SEARXNG_TOKEN = ""
+CACHE_TTL = "3600"
+RATE_LIMIT = "30"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = ""
